@@ -1,0 +1,18 @@
+package com.java.patterns_programs;
+
+public class Star {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int i,j;
+		
+		for(i=1; i<=5; i++) {
+			for(j=1; j<=i; j++) {
+				System.out.print("* ");
+			}
+			System.out.println();
+		}
+
+	}
+
+}
